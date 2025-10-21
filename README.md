@@ -1,4 +1,4 @@
-<!doctype html>
+
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -162,7 +162,7 @@
 
           </p>
 
-        </br>
+      
 
           <div class="meta" aria-hidden="true">
             <small>📍 Philippines</small>
@@ -172,7 +172,7 @@
 
 
 
-          <br/>
+   
 
       <!-- Skills -->
       <section class="card" aria-labelledby="skills-heading">
@@ -193,7 +193,7 @@
         </div>
       </section>
  
-    </br>
+
 
   <!-- Skills -->
       <section class="card" aria-labelledby="skills-heading">
